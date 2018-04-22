@@ -1,1 +1,1 @@
-Welcome to the LDME-App wiki!
+Sveiki atvykę į LDME-App wiki!
