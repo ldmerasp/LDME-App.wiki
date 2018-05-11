@@ -1,0 +1,1 @@
+* Pridėta galimybė matyti vartotojo prijungtas kameras "User area" lange.
