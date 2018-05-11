@@ -1,0 +1,2 @@
+* Pridėtas "Add" ir "Remove" funkcionalumas, leidžiantis pridėti ir pašalinti vartotojo prijungtas kameras.
+* Pridėtas "Watch cameras" funkcionalumas, leidžiantis tiesiogiai stebėti pasirinktą vaizdo kamerą, įvedus atitinkamą IP adresą.
