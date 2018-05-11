@@ -1,1 +1,1 @@
-* Pridėtas mygtukas "Settings", kuris nukelia į vartotojo nustatymus, kuriuose galima keisti, kokio tipo pranešimus vartotojas nori gauti (į el. paštą siųsti nutrauką, video, pranešti sms žinute).
+* Pridėtas mygtukas "Settings", kuris nukelia į vartotojo nustatymus, kuriuose galima keisti, kokio tipo pranešimus vartotojas nori gauti ( į el. paštą siųsti nutrauką, video, pranešti sms žinute).
