@@ -1,0 +1,1 @@
+* Pridėtas mygtukas "Settings", kuris nukelia į vartotojo nustatymus, kuriuose galima keisti, kokio tipo pranešimas vartotojas nori gauti.
