@@ -1,1 +1,1 @@
-Sveiki atvykę į LDME-App wiki!
+Sveiki atvykę į LDME-App "Saugos informacinio įrenginio" programėlės wiki!
