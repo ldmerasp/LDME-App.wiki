@@ -1,2 +1,2 @@
-* Pridėtas "Add" ir "Remove" funkcionalumas, leidžiantis pridėti ir pašalinti vartotojo prijungtas kameras.
+* Pridėtas "Add" ir "Remove" funkcionalumas, leidžiantis pridėti ir pašalinti vartotojo prijungtas kameras. Galima prijungti 6 kameras. Turint 6 prijungtas kameras, "Add" mygtukas tampa neveiklus, turint 5 ar mažiau kamerų, mygtukas yra veiklus.
 * Pridėtas "Watch cameras" funkcionalumas, leidžiantis tiesiogiai stebėti pasirinktą vaizdo kamerą, įvedus atitinkamą IP adresą.
