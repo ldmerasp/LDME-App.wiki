@@ -1,0 +1,1 @@
+* Atnaujintas programėlės GUI, panaikinus visus esamus mygtukus ir pridėjus "Menu" _popup_ mygtuką, kuriame yra visi reikalingi funkciniai mygtukai.
