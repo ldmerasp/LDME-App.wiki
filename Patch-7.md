@@ -1,0 +1,1 @@
+* Pridėta galimybė keisti vartotojo duomenis.
