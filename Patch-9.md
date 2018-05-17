@@ -1,0 +1,1 @@
+* Pataisyta klaida, kai foniniai paveikslėliai priversdavo programėlę nustoti veikti
