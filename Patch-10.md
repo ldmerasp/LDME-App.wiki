@@ -1,0 +1,1 @@
+* Pridėta galimybė mygtuko "TURN DEVICES ON" ir "TURN DEVICES OFF" paspaudimu įjungti ir išjungti prijungtas kameras
