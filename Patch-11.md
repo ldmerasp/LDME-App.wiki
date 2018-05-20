@@ -1,0 +1,1 @@
+* Pridėta galimybė paspaudus mygtuką "EMERGENCY CALL" paskambinti pagalbos numeriu "112"
