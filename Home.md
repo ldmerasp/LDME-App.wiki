@@ -5,3 +5,5 @@ Komandos nariai: Lukas Šimkus, Deividas Pečiulionis, Marius Makusis, Edgaras S
 Programėlės kodą rašo: Deividas Pečiulionis
 
 Programėlės dizainas: Edgaras Stonys
+
+Dokumentacija ir analizė: Lukas Šimkus, Marius Makusis
